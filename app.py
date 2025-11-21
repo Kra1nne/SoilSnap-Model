@@ -31,7 +31,7 @@ else:
 # Default model URL points to the GitHub release asset (direct binary)
 MODEL_URL = os.environ.get(
     "MODEL_URL",
-    "https://github.com/Cabarrubias-Ryan/SoilSnapModel/releases/download/v1.0/final_model_20251027_131112.h5"
+    "https://github.com/Kra1nne/SoilSnap-Model/releases/download/v1.0/final_model_20251027_131112.h5"
 )
 
 # Confidence threshold used for "not soil" detection
